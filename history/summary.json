@@ -51,19 +51,18 @@
     "url": "$SITE_B4FF5A3281C769C7A5E8725601EB5103CC1A283263F13BFA8ED8BE3FD675670F",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "sss",
-    "status": "up",
+    "status": "down",
     "uptime": "99.27%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.82%",
     "uptimeMonth": "99.94%",
     "uptimeYear": "98.46%",
-    "time": 4435,
-    "timeDay": 2750,
-    "timeWeek": 3837,
-    "timeMonth": 3302,
-    "timeYear": 4770,
+    "time": 4430,
+    "timeDay": 2252,
+    "timeWeek": 3629,
+    "timeMonth": 3258,
+    "timeYear": 4764,
     "dailyMinutesDown": {
-      "2026-03-11": 16,
       "2026-03-13": 33,
       "2026-03-16": 13,
       "2026-03-17": 29,
@@ -112,7 +111,8 @@
       "2026-10-28": 1440,
       "2026-10-27": 1358,
       "2026-12-04": 8,
-      "2026-12-18": 18
+      "2026-12-18": 18,
+      "2026-12-21": 0
     }
   }
 ]
